@@ -61,3 +61,10 @@ I built these widgets into my [Quickshell bar](guide/03-quickshell.md). Click th
 - Choose the keyboard, locale, displays and drivers that suit your machine. You can complete the base desktop without a GitHub account or anyone else’s dotfiles.
 
 This is a community walkthrough for the CachyOS Desktop edition. The examples were checked in December 2026 against installed package files including Hyprland 0.57, uwsm 0.27 and Quickshell 0.3. CachyOS is a rolling release. When your files differ, start with the [CachyOS wiki](https://wiki.cachyos.org/) and the examples shipped with your packages.
+
+## License
+
+- **Guides and code.** The [MIT License](LICENSE) covers my original writing, commands and configuration examples in this README and `guide/`.
+- **Screenshots.** [Creative Commons Attribution 4.0](assets/LICENSE) covers my original contributions to the screenshots in `assets/`. When sharing them, credit [SiddharthPant](https://github.com/SiddharthPant/cachyos-setup), link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and note any changes.
+
+Third-party content visible in the screenshots, including wallpaper, icons and album art, remains subject to its own terms. These licenses apply only to this repository.
