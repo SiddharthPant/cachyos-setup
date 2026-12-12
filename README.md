@@ -2,6 +2,8 @@
 
 I start with **No Desktop** in the CachyOS installer, boot to a text console, then build a Wayland desktop a piece at a time. Limine gives me a way to boot Btrfs snapshots after an update. A text greeter starts Hyprland through uwsm, and Quickshell provides the bar, launcher and notifications.
 
+![My CachyOS desktop running Hyprland with the Quickshell bar and app launcher open](assets/desktop.jpg)
+
 **I tailored this guide to my hardware and personal preferences.** Before you start, check your CPU, GPU, RAM and disk layout. Adapt the steps to your machine and how you like to use it, or ask an AI agent to help you decide what to change or skip.
 
 **[Start with the installer →](guide/01-install.md)** · [Already running CachyOS?](guide/02-desktop.md) · [Just here for Quickshell?](guide/03-quickshell.md)
@@ -21,6 +23,26 @@ Keep the guide open on a second device until you can launch Firefox in [your fir
 | [4 · Test and recover](guide/04-checks.md) | Check the desktop, restore your own files and learn the fallback paths | You know how to return to a console if a change breaks login |
 
 **Decide about hibernation before partitioning.** For the simplest setup, keep the default compressed swap in RAM. For the disk-backed setup I use, reserve a swap partition in step 1. Configure it after the desktop works.
+
+## My Quickshell widgets
+
+I built these widgets into my [Quickshell bar](guide/03-quickshell.md). Click the coffee cup to keep the screen awake or the mouse battery indicator to change DPI and polling rate.
+
+<table>
+<tr>
+<td width="54%" valign="top">
+<p><strong>Audio &amp; media</strong></p>
+<img src="assets/widgets/media.png" alt="Quickshell playback controls and per-app volume below the song title in the panel">
+<p>Click the song title for playback controls or the speaker icon for the <a href="assets/widgets/audio.png">full audio mixer</a>.</p>
+</td>
+<td width="46%" valign="top">
+<p><strong>Caffeine · Keep Awake</strong></p>
+<p><img src="assets/widgets/caffeine.png" alt="Keep Awake timer presets below the coffee cup button in the panel"></p>
+<p><strong>OpenRazer mouse controls</strong></p>
+<img src="assets/widgets/openrazer.png" alt="Battery level, DPI presets and polling rates below the mouse battery button in the panel">
+</td>
+</tr>
+</table>
 
 ## Optional parts of my setup
 
